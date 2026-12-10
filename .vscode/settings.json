@@ -1,0 +1,7 @@
+{
+  "r.bracketedPaste": true,
+  "r.plot.useHttpgd": true,
+  "r.alwaysUseActiveTerminal": true,
+  "files.encoding": "utf8",
+  "files.eol": "\n"
+}

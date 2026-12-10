@@ -1,0 +1,18 @@
+# R artifacts & history
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rcheck/
+
+# Generated outputs
+output/plots/*.png
+output/plots/*.pdf
+output/interactive/*.html
+output/interactive/*_files/
+Rplots.pdf
+
+# VS Code & OS files
+.DS_Store
+Thumbs.db
+desktop.ini
