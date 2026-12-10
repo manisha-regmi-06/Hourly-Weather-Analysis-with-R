@@ -133,3 +133,15 @@ Generated PNG charts are saved to `output/plots/` and interactive Plotly widgets
 15. **Wind Direction Circular Bar Plot** — Polar bar chart of average wind direction by day of month.
 16. **Wind Direction Violin Plot (Plotly)** — Interactive violin and box plot of wind direction on warm hours (`temp > 70` °F).
 17. **Temperature vs. Humidity Animated Scatter (Plotly)** — Interactive scatter plot animated across `hour` and faceted by `month`.
+
+---
+
+## Sample Visualizations
+
+| Temperature Distribution | Hour, Temp & Dew Point Pairs Plot |
+| :---: | :---: |
+| ![Temperature Distribution](output/plots/01_temperature_histogram.png) | ![Pairs Plot](output/plots/08_anderson_pairs_plot.png) |
+
+| Pressure by Wind Direction Sector | Circular Bar Plot of Wind Direction |
+| :---: | :---: |
+| ![Pressure vs Wind Direction](output/plots/13_wind_direction_vs_pressure_jitter_boxplot.png) | ![Circular Bar Plot](output/plots/15_wind_direction_circular_barplot.png) |

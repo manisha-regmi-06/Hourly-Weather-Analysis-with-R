@@ -5,8 +5,7 @@
 .Rproj.user/
 *.Rcheck/
 
-# Generated outputs
-output/plots/*.png
+# Generated outputs (keep PNG plots tracked; ignore large interactive JS bundles)
 output/plots/*.pdf
 output/interactive/*.html
 output/interactive/*_files/
